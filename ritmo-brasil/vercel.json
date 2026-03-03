@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "name": "ritmo-brasil",
+  "cleanUrls": true,
+  "framework": null,
+  "installCommand": null,
+  "buildCommand": null,
+  "outputDirectory": "./",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
